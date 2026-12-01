@@ -1323,6 +1323,169 @@ text-align: center;
 }
 </style>
 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Noto+Serif+Devanagari:wght@600;700&display=swap">
+<style>
+/* ===== RoyalVeda-style design layer ===== */
+:root{--g:#0B3D2E;--g2:#1B7A43;--gold:#C9A227;--gold2:#D4AF37;--cream:#FFF9EE;--ink:#1A2E1A;--mut:#5d6a62;--line:#EADFCB}
+*{font-family:"Noto Sans Devanagari",system-ui,sans-serif}
+body{background:var(--cream);color:var(--ink);line-height:1.65;overflow-x:hidden}
+h1,h2,h3{font-family:"Noto Serif Devanagari",serif;line-height:1.3}
+
+.goldline{height:3px;background:linear-gradient(90deg,var(--gold),var(--gold2),var(--gold))}
+.topbar{background:var(--g);color:#d9e4dc;font-size:13px;padding:7px 24px}
+.topbar div{max-width:1132px;margin:auto;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+header{background:#fff;box-shadow:none;border-bottom:1px solid var(--line)}
+.navbar{max-width:1180px;padding:11px 24px;min-height:76px;gap:16px}
+.logo-icon{width:54px;height:54px}
+.logo h2{font-family:"Cormorant Garamond",serif;font-weight:700;font-size:24px;line-height:1;color:var(--g)}
+.logo span{color:var(--gold);letter-spacing:.14em;margin-top:5px}
+nav{gap:24px}
+nav a{color:var(--ink)}
+nav a:hover{color:var(--gold)}
+.nav-button,.nav-button.cod-btn-nav{border-radius:6px;background:var(--g)!important;color:#fff!important;padding:9px 18px}
+.nav-button.cod-btn-nav{background:var(--gold)!important;color:#17120C!important}
+
+.btn{border-radius:6px;padding:12px 22px;font-size:15px;border:1.5px solid transparent;cursor:pointer}
+.primary{background:var(--g);color:#fff}
+.primary:hover{background:var(--g2)}
+.cod-btn-product,.cod-btn-reviews{background:var(--gold)!important;color:#17120C!important}
+.cod-btn-product:hover,.cod-btn-reviews:hover{background:var(--gold2)!important}
+
+section{padding:50px 24px}
+.container{max-width:1132px}
+
+/* hero */
+.hero{position:relative;overflow:hidden;min-height:0;padding:34px 24px;
+background:radial-gradient(circle at 14% 22%,rgba(27,122,67,.55),transparent 46%),radial-gradient(circle at 86% 16%,rgba(212,175,55,.32),transparent 44%),radial-gradient(circle at 70% 90%,rgba(16,110,92,.45),transparent 50%),linear-gradient(135deg,#0B3D2E,#14573c 55%,#0B3D2E);
+background-size:220% 220%;animation:rvGrad 16s ease infinite}
+.hero:after{content:"";position:absolute;right:-140px;top:-120px;width:540px;height:540px;border-radius:50%;border:1px solid rgba(212,175,55,.25);box-shadow:0 0 0 60px rgba(212,175,55,.05),0 0 0 140px rgba(212,175,55,.03);pointer-events:none}
+.hero-container{max-width:1132px;padding:40px 0;grid-template-columns:1.15fr .85fr;gap:44px;position:relative;z-index:1}
+.tag{background:none;padding:0;border-radius:0;color:var(--gold2);font-weight:500;letter-spacing:.2em;text-transform:uppercase;margin-bottom:16px}
+.hero h1{font-size:46px;line-height:1.3;color:#fff;margin-bottom:18px}
+.hero h1 span{color:#fff;font-family:inherit}
+.hero p{color:#cfe0d6;max-width:520px;margin-bottom:28px}
+.hero .buttons{gap:14px}
+.hero .btn.primary,.hero .cod-btn-hero{background:var(--gold)!important;color:#17120C}
+.hero .secondary{background:transparent;color:var(--gold2);border-color:var(--gold2)}
+.hero .secondary:hover{background:rgba(212,175,55,.14)}
+.hero-card{background:rgba(255,255,255,.06);border:1px solid rgba(212,175,55,.4);border-radius:18px;padding:34px 28px;box-shadow:none;animation:rvFloat 5.5s ease-in-out infinite}
+.product-placeholder{height:340px;background:none;margin-bottom:14px}
+.hero-card h3{font-family:"Cormorant Garamond",serif;color:#fff;font-size:28px}
+.hero-card p{color:var(--gold2);font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin:4px auto 0}
+
+/* strips */
+.trust{background:#fff;border-top:3px solid var(--gold);border-bottom:1px solid var(--line);display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding:22px 24px;text-align:center}
+.trust b{color:var(--gold);font-size:16px}
+.marquee{background:var(--g);border-top:1px solid rgba(212,175,55,.3);border-bottom:1px solid rgba(212,175,55,.3);overflow:hidden;padding:11px 0;white-space:nowrap}
+.mq-track{display:inline-flex;animation:rvMq 26s linear infinite}
+.marquee:hover .mq-track{animation-play-state:paused}
+.mq-track span{color:#e9ddbf;font-size:14.5px;font-weight:600;padding-right:36px}
+
+/* headings */
+.section-title{margin-bottom:30px}
+.section-title small{color:var(--gold);font-size:13px;font-weight:500;letter-spacing:.2em}
+.section-title h2,.why .section-title h2{font-size:31px;color:var(--g);position:relative;padding-bottom:13px;margin:8px 0 0}
+.section-title h2:after{content:"";position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:56px;height:3px;border-radius:3px;background:linear-gradient(90deg,var(--gold),var(--gold2))}
+.section-title p,.why .section-title p{color:var(--mut);max-width:640px;margin:10px auto 0}
+
+/* about */
+#about{background:radial-gradient(circle at 94% 8%,rgba(212,175,55,.12),transparent 42%),radial-gradient(circle at 4% 95%,rgba(27,122,67,.08),transparent 40%),#fff}
+.about-grid{gap:24px}
+.about-card{background:var(--cream);border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:12px;box-shadow:none;padding:28px}
+.about-card h3{color:var(--g);font-size:23px}
+.about-card p{color:var(--mut)}
+.about-list li::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--gold)}
+
+/* product */
+.product-section{background:var(--cream)}
+.product-image{background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold2);border-radius:14px;padding:14px;box-shadow:none}
+.product-info h2{color:var(--g);font-size:31px}
+.product-info p{color:var(--mut)}
+.benefit{background:#fff;border:1px solid var(--line);border-left:4px solid var(--g2);border-radius:12px;color:var(--g)}
+.benefit span{color:var(--gold)}
+
+/* process: dark steps */
+#process{background:radial-gradient(circle at 18% 22%,rgba(212,175,55,.24),transparent 46%),radial-gradient(circle at 84% 82%,rgba(27,122,67,.45),transparent 50%),var(--g);color:#fff}
+#process .section-title h2{color:#fff}
+#process .section-title small{color:var(--gold2)}
+#process .section-title p{color:#c5d3ca}
+.process-grid{gap:20px}
+.process-card{background:none;box-shadow:none;border-radius:0;border-top:2px solid var(--gold);padding:18px 0 0;text-align:left}
+.number{background:none;width:auto;height:auto;display:block;margin:0;color:var(--gold2);font:700 34px "Cormorant Garamond",serif}
+.process-card h3{color:#fff;font-size:17px;margin:4px 0}
+.process-card p{color:#c5d3ca;font-size:14px}
+
+/* why */
+.why{background:radial-gradient(circle at 6% 85%,rgba(27,122,67,.1),transparent 42%),radial-gradient(circle at 96% 15%,rgba(212,175,55,.12),transparent 42%),#fff;color:var(--ink)}
+.why-grid{gap:18px}
+.why-card{background:var(--cream);border:1px solid var(--line);border-left:4px solid var(--g2);border-radius:12px;text-align:left;padding:20px 22px}
+.why-icon{font-size:26px}
+.why-card h3{color:var(--g);font-size:16px;font-family:"Noto Sans Devanagari",sans-serif}
+.why-card p{color:var(--mut)}
+
+/* reviews */
+.reviews{gap:20px}
+.review{background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold2);border-radius:14px;box-shadow:none;padding:22px}
+.review p{color:var(--mut)}
+.review strong{color:var(--g)}
+.stars{color:var(--gold)}
+.review,.why-card,.about-card{transition:transform .18s ease,box-shadow .18s ease}
+.review:hover,.why-card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(11,61,46,.12)}
+
+/* contact + footer */
+.contact-section{background:var(--cream)}
+.contact-info{background:#fff;color:var(--ink);border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:12px;padding:30px}
+.contact-info h2{color:var(--g);font-size:25px}
+.contact-info>p,.contact-item p{color:var(--mut)}
+.contact-item strong{color:var(--g)}
+footer{background:radial-gradient(circle at 85% 20%,rgba(27,122,67,.5),transparent 45%),radial-gradient(circle at 10% 90%,rgba(212,175,55,.14),transparent 45%),#07301f;padding:50px 24px 22px}
+.footer-grid,.copyright{max-width:1132px}
+footer h3{color:#fff}
+footer p,footer a{color:#b9c9be}
+footer a:hover{color:#fff}
+.copyright{color:#9fb3a7}
+
+/* order form */
+.cod-modal{border-radius:14px}
+.cod-modal-header{background:var(--g);border-radius:14px 14px 0 0;border-bottom:3px solid var(--gold)}
+.cod-modal-header p{color:#c5d3ca}
+.cod-plan{border-color:var(--line)}
+.cod-plan:hover,.cod-plan.selected{border-color:var(--gold)}
+.cod-plan.selected{background:var(--cream)}
+.cod-badge{background:var(--g)}
+.cod-price,.cod-total-row #codTotalAmount{color:var(--g)}
+.cod-save{color:#9a7a12}
+.cod-total-row{background:var(--cream);border:1px solid var(--line)}
+.cod-confirm-btn,.cod-confirm-btn:hover{background:var(--gold);color:#17120C;border-radius:6px}
+.cod-sticky-btn,.cod-sticky-btn:hover{background:var(--gold);color:#17120C;border-radius:6px}
+body:has(.cod-overlay[style*="flex"]) .cod-sticky-btn{visibility:hidden}
+
+@keyframes rvGrad{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+@keyframes rvFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+@keyframes rvMq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.hero,.hero-card,.mq-track{animation:none}}
+
+@media(max-width:1050px) and (min-width:901px){nav{gap:12px}nav a{font-size:13px}}
+@media(max-width:900px){
+.hero-container{grid-template-columns:1fr;gap:26px}
+.hero h1{font-size:31px}
+.trust{grid-template-columns:1fr 1fr}
+.topbar div{justify-content:center;text-align:center}
+.section-title h2,.why .section-title h2{font-size:25px}
+.process-grid{grid-template-columns:1fr}
+}
+@media(max-width:550px){
+section{padding:46px 16px}
+.hero{padding:8px 16px}
+.hero-container{padding:36px 0}
+.footer-grid{grid-template-columns:1fr}
+footer{padding-bottom:90px}
+}
+</style>
+
 <!-- Meta Pixel Code -->
 <script>
 !function(f,b,e,v,n,t,s)
@@ -1348,6 +1511,9 @@ src="https://www.facebook.com/tr?id=30000366286217834&ev=PageView&noscript=1"
 </head>
 
 <body>
+
+<div class="goldline"></div>
+<div class="topbar"><div><span>Ayurvedic Wellness Solution</span><span>Phone: +91 95718 85238</span></div></div>
 
 <!-- =========================
 HEADER
@@ -1495,6 +1661,9 @@ Ayurvedic Wellness Product
 </div>
 
 </section>
+
+<div class="trust"><b>Ayurvedic formulation</b><b>Easy to use</b><b>Wellness support</b><b>Customer guidance</b></div>
+<div class="marquee" aria-hidden="true"><div class="mq-track"><span>Ayurvedic formulation ✦</span><span>Easy to use ✦</span><span>Wellness support ✦</span><span>Customer guidance ✦</span><span>पैसा डिलीवरी पर ✦</span><span>कोई एडवांस नहीं ✦</span><span>Ayurvedic formulation ✦</span><span>Easy to use ✦</span><span>Wellness support ✦</span><span>Customer guidance ✦</span><span>पैसा डिलीवरी पर ✦</span><span>कोई एडवांस नहीं ✦</span><span>Ayurvedic formulation ✦</span><span>Easy to use ✦</span><span>Wellness support ✦</span><span>Customer guidance ✦</span><span>पैसा डिलीवरी पर ✦</span><span>कोई एडवांस नहीं ✦</span><span>Ayurvedic formulation ✦</span><span>Easy to use ✦</span><span>Wellness support ✦</span><span>Customer guidance ✦</span><span>पैसा डिलीवरी पर ✦</span><span>कोई एडवांस नहीं ✦</span></div></div>
 
 <!-- =========================
 ABOUT
